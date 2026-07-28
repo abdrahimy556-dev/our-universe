@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Universe ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<nav>
+
+<h2>❤️ Our Universe</h2>
+
+<div class="links">
+<a href="#about">About Us</a>
+<a href="#gallery">Gallery</a>
+<a href="#letters">Letters</a>
+<a href="#countdown">Countdown</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<h1>Welcome My Love ❤️</h1>
+
+<p>
+This little universe was made only for you.
+Every click, every animation and every page
+was created with love.
+</p>
+
+</section>
+
+<section id="about" class="card">
+
+<h2>💖 About Us</h2>
+
+<p>
+
+Distance only measures miles.
+
+It can never measure love.
+
+No matter where you are,
+
+my heart somehow always finds yours.
+
+</p>
+
+</section>
+
+<section id="gallery" class="card">
+
+<h2>📸 Our Memories</h2>
+
+<section id="gallery" class="card">
+
+<h2>📸 Our Memories</h2>
+
+<div class="gallery">
+
+<img src="photo1.jpeg" class="photo" onclick="openImage(this.src)">
+<img src="photo2.jpeg" class="photo" onclick="openImage(this.src)">
+<img src="photo3.jpeg" class="photo" onclick="openImage(this.src)">
+<img src="photo4.jpeg" class="photo" onclick="openImage(this.src)">
+
+</div>
+
+<div id="viewer" onclick="closeImage()">
+    <img id="viewerImg">
+</div>
+
+</section>
+<section class="card">
+
+<h2>🎵 Our Song</h2>
+
+<audio id="song" src="song.mpeg"></audio>
+
+<button onclick="toggleSong()" id="musicBtn">
+▶ Play Our Song
+</button>
+
+</section>
+<section id="countdown" class="card">
+
+<h2>⏳ Countdown Until We Meet</h2>
+
+<h1 id="days">Loading...</h1>
+
+</section>
+
+<section id="letters" class="card">
+
+<h2>💌 Open When...</h2>
+
+<button onclick="showLetter('sad')">You're Sad</button>
+
+<button onclick="showLetter('miss')">You Miss Me</button>
+
+<button onclick="showLetter('smile')">You Need A Smile</button>
+
+<button onclick="showLetter('sleep')">You Can't Sleep</button>
+
+<div id="letterBox"></div>
+
+</section>
+<script src="script.js"></script>
+
+</body>
+
+</html>
